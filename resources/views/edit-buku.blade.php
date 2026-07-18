@@ -35,14 +35,12 @@
                                 <div class="col-md-6">
                                     <div class="mb-3">
                                         <label for="validationCustom03" class="form-label">Category</label>
-                                        <select class="form-select" id="validationCustom03" name="category" value="{{ old('judul', $item->category) }}">
+                                        <select class="form-select" id="validationCustom03" name="category" value="">
                                             <option selected disabled value="">Silahkan Pilih</option>
-                                            <option>Fiksi</option>
-                                            <option>Science</option>
+                                            <option value="fiksi" {{ old('category', $item->category) == 'fiksi' ? 'selected' : '' }}>Fiksi</option>
+                                            <option value="science"
+                                            {{ old('category', $item->category) == 'science' ? 'selected' : '' }}>Science</option>
                                         </select>
-                                        <div class="invalid-feedback">
-                                            Please select a valid state.
-                                        </div>
 
                                     </div>
                                 </div>

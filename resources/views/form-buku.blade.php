@@ -36,8 +36,8 @@
                                         <label for="validationCustom03" class="form-label">Category</label>
                                         <select class="form-select" id="validationCustom03" name="category" required>
                                             <option selected disabled value="">Silahkan Pilih</option>
-                                            <option>Fiksi</option>
-                                            <option>Science</option>
+                                            <option value="fiksi">Fiksi</option>
+                                            <option value="science">Science</option>
                                         </select>
                                         <div class="invalid-feedback">
                                             Please select a valid state.

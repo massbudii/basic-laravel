@@ -22,6 +22,22 @@
             </li>
 
 
+            <li>
+                <a href="{{ route('form.mahasiswa') }}" class="tp-link">
+                    <i class="fa-solid fa-pen-to-square"></i>
+                    <span> Tambah Mahasiswa</span>
+                </a>
+            </li>
+
+
+            <li>
+                <a href="{{ route('data.mahasiswa') }}" class="tp-link">
+                    <i class="fa-solid fa-table"></i>
+                    <span> Data Mahasiswa </span>
+                </a>
+            </li>
+
+
             </ul>
 
         </div>
