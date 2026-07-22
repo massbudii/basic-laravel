@@ -70,7 +70,7 @@
                                                         class="btn btn-warning btn-sm"><i
                                                             class="fa-solid fa-pencil"></i></a>
                                                     <form action="{{ route('buku.hapus', $item->id) }}" method="POST"
-                                                        style="display:inline;">
+                                                        style="display:inline;" onsubmit="return:confirm('Apakah yakin ingin menghapus data ini')">
                                                         @csrf
                                                         @method('DELETE')
                                                         <button type="submit" class="btn btn-danger btn-sm">

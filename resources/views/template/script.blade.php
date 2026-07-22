@@ -7,8 +7,20 @@
  <script src="{{ asset('assets/js/app.js') }}"></script>
  <script src="{{ asset('assets/libs/toastr/build/toastr.min.js') }}"></script>
 
+ <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    @if (session('sukses'))
+        <script>
+            Swal.fire({
+                title: "Berhasil",
+                text: '{{ session('sukses') }}',
+                icon: "success",
+                draggable: true
+            });
+        </script>
+    @endif
 
- <script>
+    
+ {{-- <script>
      toastr.options = {
          closeButton: false,
          debug: false,
@@ -35,5 +47,5 @@
          toastr.error({!! json_encode(session('error')) !!});
      @endif
 
-     
- </script>
+
+ </script> --}}

@@ -24,5 +24,5 @@ Route::put('/mahasiswa/update/{id}', [MahasiswaController::class, 'update'])->na
 
 
 
-Route::get('/form-guunung', )
+
 
